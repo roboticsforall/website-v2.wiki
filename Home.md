@@ -1,1 +1,1 @@
-Welcome to the website-v2 wiki!
+Welcome to the RFA website wiki! We will use this wiki for extra development resources or documentation.
