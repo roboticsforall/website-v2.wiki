@@ -17,7 +17,7 @@ In order to fetch the codebase, you need to do the following.
 ## Running the Codebase
 1. npm install will install all dependencies for the NextJS app, and the Prismic Slice Machine
 2. To run the app, run `npm run dev`
-3. To run the slicemachine, run 'npm run slicemachine`
+3. To run the slicemachine, run `npm run slicemachine`
 
 ## General Developer Workflow
 I will manage the assignment and creation of issues. However, these are the general steps to take. 
