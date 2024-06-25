@@ -14,7 +14,7 @@ In order to fetch the codebase, you need to do the following.
 3. Wait until the command is finished. You should now see all the folders and files related to the website populate
 4. cd into the `website` folder. Then run `npm install`. This will install all the dependencies necessary to run the website
 
-##Running the Codebase
+## Running the Codebase
 1. npm install will install all dependencies for the NextJS app, and the Prismic Slice Machine
 2. To run the app, run `npm run dev`
 3. To run the slicemachine, run 'npm run slicemachine`
