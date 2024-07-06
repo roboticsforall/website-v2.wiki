@@ -15,5 +15,5 @@ Refer to these docs [Prismic Documentation for NextJS](https://prismic.io/docs/s
 
 Resources to Debugging
 
-###Variations
-1. [types-properties-do-not-exist-on-slice-variations](https://community.prismic.io/t/types-properties-do-not-exist-on-slice-variations/12325/2)
+### Variations
+1. [Slice Variation Properties Don't Exist](https://community.prismic.io/t/types-properties-do-not-exist-on-slice-variations/12325/2)
