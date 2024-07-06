@@ -13,7 +13,7 @@ Refer to these docs [Prismic Documentation for NextJS](https://prismic.io/docs/s
 
 ## Debugging
 
-Resources to Debugging
+Resources for Debugging
 
 ### Variations
 1. [Slice Variation Properties Don't Exist](https://community.prismic.io/t/types-properties-do-not-exist-on-slice-variations/12325/2)
