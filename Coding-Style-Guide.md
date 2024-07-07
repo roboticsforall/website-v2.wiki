@@ -66,6 +66,7 @@ The Figma design has set spacings between typography, buttons, and other element
 
 * Spacing between Headings: 1.25 rem (20 px)
 * Spacing between Buttons to other elements: 2.5 rem (40px)
+* Top and Bottom padding of all sections (where applicable) is 3 rem
 
 ### Card Components
 
