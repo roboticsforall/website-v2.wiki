@@ -14,6 +14,8 @@ Refer to these docs [Prismic Documentation for NextJS](https://prismic.io/docs/s
 Stick to the Prismic naming conventions.
 
 * Use generic names for field labels and ids like Button, Link, Title, Header, Description. Don't use words like heroButton, fiftyFiftyImage, etc.
+* If more than one variation exists, pick one variations to be the default. Use short and simple names for each variation.
+  * Ex. ThreeColumn (default), ThreeColumnHeaderOnly, HorizontalCardRightImage (default), HorizontalCardLeftImage
 
 ## General Tips
 
