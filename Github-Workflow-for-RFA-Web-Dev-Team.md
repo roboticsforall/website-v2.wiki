@@ -10,7 +10,7 @@ Issues will be split between features (prototypes), bugs, and content/design. Fe
 ## Fetching the Codebase
 In order to fetch the codebase, you need to do the following. 
 1. Create a folder to store the repository. For example, `rfa-website`
-2. Navigate to this folder through Terminal/Command Line. Type the command, `git clone https://github.com/roboticsforall/website.git`
+2. Navigate to this folder through Terminal/Command Line. Type the command, `git clone https://github.com/roboticsforall/website-v2.git`
 3. Wait until the command is finished. You should now see all the folders and files related to the website populate
 4. cd into the `website` folder. Then run `npm install`. This will install all the dependencies necessary to run the website
 
