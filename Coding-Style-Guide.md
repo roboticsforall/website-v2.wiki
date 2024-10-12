@@ -29,6 +29,10 @@ The Figma design has gutters of 24px. For our purposes, any column space must be
 
 In the case of flexbox and grid, use the `gap={"1.5rem"}` property. This will ensure column and row gaps are consistent. For flexbox, depending on how you responsively scale, you may have to adjust the width of the flex containers.
 
+_**For almost all cases, use either Grid or Flexbox.**_ For special cases, you may convert flexbox into a grid system as shown below
+
+**Special Cases ----**
+
 Look at the ColumnCards slice/variations to understand how I adjusted the width of the flex containers to maintain the 2, 3, and 4 columns.
 
 From ThreeColumn.tsx. Adding the gap made the flex containers break, hence I had to adjust the width based on the gap. 3 columns, 2 gaps, Hence `flex width - gap width * 2/3`
