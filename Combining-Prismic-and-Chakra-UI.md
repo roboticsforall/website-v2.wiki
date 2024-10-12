@@ -43,5 +43,8 @@ Note that this composition preserves styling but for some reason doesn't allow l
 
 ## Prismic Images
 
-Use the PrismicNextImage Component
+Use the PrismicNextImage Component. Don't mess with the other attributes, they should be set by the image in the cms itself.
 
+```
+<PrismicNextImage field={slice.primary.image} />
+```
