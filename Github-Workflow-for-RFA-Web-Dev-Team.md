@@ -43,7 +43,7 @@ Once you are ready to submit a pr, do the following things:
 5. Push your changes to github
 
 Once you are done with the steps above, submit a pr for the branch:
-1. Add Arvind (DevSandboxx) as a reviewer
+1. Add your manager as a reviewer
 2. Link your issue to the pr
 3. Add the project if not already done
 
